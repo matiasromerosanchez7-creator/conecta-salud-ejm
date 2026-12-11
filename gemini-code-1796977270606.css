@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #1a1a1a;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #222;
+  background-color: #ffffff;
+}
+
+/* Barra superior */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 2px solid #222;
+  flex-wrap: wrap;
+}
+
+.notif-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1.5px solid #222;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+}
+
+.brand-title {
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+}
+
+/* Selector entre las 3 pantallas */
+.role-switcher {
+  display: flex;
+  gap: 6px;
+}
+
+.role-link {
+  padding: 6px 10px;
+  border: 1.5px solid #222;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #1a1a1a;
+  font-size: 0.85rem;
+  background-color: #ffffff;
+}
+
+.role-link.active {
+  background-color: #222222;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Contenedor principal */
+.workspace {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 68px);
+}
+
+/* Menú lateral */
+.sidebar {
+  width: 215px;
+  border-right: 2px solid #222;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px;
+  gap: 24px;
+}
+
+.nav-group,
+.nav-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #1a1a1a;
+  background: #ffffff;
+  border: 1.5px solid #222;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nav-item.active {
+  background-color: #e9ecef;
+  font-weight: bold;
+}
+
+/* Área central */
+.main-content {
+  position: relative;
+  flex: 1;
+  padding: 24px 32px 84px;
+}
+
+.greeting-bar {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.greeting-bar h2 {
+  font-size: 1.35rem;
+  font-weight: normal;
+}
+
+.center-panel {
+  display: flex;
+  justify-content: center;
+}
+
+.calendar-wrapper {
+  border: 1.5px solid #222;
+}
+
+.calendar-month {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px;
+  border-bottom: 1.5px solid #222;
+  background-color: #f0f0f0;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 95px);
+  border: 1.5px solid #222;
+}
+
+.calendar-wrapper .calendar-grid {
+  border: none;
+}
+
+.cell {
+  height: 54px;
+  border: 1px solid #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-cell {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+/* Botón Chat flotante */
+.chat-fab {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 2px solid #222;
+  border-radius: 24px;
+  background-color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Adaptación móvil básica */
+@media (max-width: 700px) {
+  .workspace {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid #222;
+  }
+}

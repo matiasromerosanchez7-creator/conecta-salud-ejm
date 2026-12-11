@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta Salud - Voluntarios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button type="button" class="notif-btn" aria-label="Notificaciones">
+        🔔 <span>Notificaciones</span>
+      </button>
+
+      <div class="brand">
+        <span class="brand-logo" aria-hidden="true">◎</span>
+        <h1 class="brand-title">CONECTA SALUD</h1>
+      </div>
+
+      <nav class="role-switcher" aria-label="Cambiar vista de segmento">
+        <a href="index.html" class="role-link">Pacientes</a>
+        <a href="voluntarios.html" class="role-link active">Voluntarios</a>
+        <a href="medicos.html" class="role-link">Médicos</a>
+      </nav>
+    </header>
+
+    <div class="workspace">
+      <!-- Menú lateral exacto de Pantalla 2 -->
+      <aside class="sidebar" aria-label="Menú Voluntarios">
+        <nav class="nav-group">
+          <a href="#" class="nav-item active">🏠 <span>Inicio</span></a>
+          <a href="#" class="nav-item">🗓️ <span>Calendario</span></a>
+          <a href="#" class="nav-item">✉️ <span>Correo</span></a>
+          <a href="#" class="nav-item">➕ <span>Registra Actividad</span></a>
+        </nav>
+
+        <div class="nav-footer">
+          <button type="button" class="nav-item">♿ <span>Accesibilidad</span></button>
+          <button type="button" class="nav-item">👤 <span>Perfil ▴</span></button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section class="greeting-bar">
+          <h2>Hola <strong>"Nombre Voluntario"</strong></h2>
+        </section>
+
+        <section class="center-panel" aria-label="Calendario de voluntario">
+          <div class="calendar-grid">
+            <div class="cell header-cell">Lun</div>
+            <div class="cell header-cell">Mar</div>
+            <div class="cell header-cell">Mié</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+          </div>
+        </section>
+
+        <button type="button" class="chat-fab" aria-label="Abrir Chat">
+          <span>Chat</span> 💬
+        </button>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
